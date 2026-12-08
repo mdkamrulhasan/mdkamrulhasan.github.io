@@ -91,88 +91,46 @@
     "text": "Technical Skills\n\nLanguages: Python, C++, Java, MATLAB\nML / DL: TensorFlow, Keras, PyTorch, Spark ML, Azure ML, MLflow, MLOps\nBig Data: Apache Spark, Databricks, Delta Lake, BigQuery\nCloud: AWS, Azure, GCP\nDatabases: MySQL, Oracle, MS-SQL, BigQuery, MongoDB, Neo4j\nDevOps: Docker, Kubernetes, Git, SVN\nVisualization: Plotly, Dash, Matplotlib\nEnvironments: PyCharm, JupyterLab, Eclipse, IntelliJ, Visual Studio Code\n\nLast updated: October 4, 2026."
   },
   {
-    "objectID": "research/ml.html",
-    "href": "research/ml.html",
-    "title": "Generalizable & Trustworthy Machine Learning",
+    "objectID": "research/soil-moisture.html",
+    "href": "research/soil-moisture.html",
+    "title": "Higher-Resolution Soil-Moisture Prediction Using Satellite Data and Sparse Local Sensor Networks",
     "section": "",
-    "text": "← Back to Research\nMachine learning and AI methods that generalize beyond their training data and operate effectively with limited, heterogeneous, uncertain, or multimodal data.\nFigure: Effect of classifier complexity and noisy-label learning on a two-moons dataset. Unlabeled data helps the flexible RBF classifier far more than the linear one. Source: Rim, Hasan, Puech, and Pal (2015), Fig. 3."
+    "text": "← Back to AI for Scientific & Societal Applications\nFigure: Daily soil moisture from NASA SMAP (surface and root-zone) compared with ISMN ground measurements at Gaylord-9-SSW, Michigan. Source: Hasan et al. (2026)."
   },
   {
-    "objectID": "research/ml.html#research-topics",
-    "href": "research/ml.html#research-topics",
-    "title": "Generalizable & Trustworthy Machine Learning",
-    "section": "Research Topics",
-    "text": "Research Topics\n\nDeep and probabilistic machine learning\nSemi-supervised and weakly supervised learning\nGenerative AI and generative models\nMultimodal learning\nRepresentation learning\nRobustness, generalization, and trustworthy AI"
+    "objectID": "research/soil-moisture.html#overview",
+    "href": "research/soil-moisture.html#overview",
+    "title": "Higher-Resolution Soil-Moisture Prediction Using Satellite Data and Sparse Local Sensor Networks",
+    "section": "Overview",
+    "text": "Overview\nIrrigation is a major driver of groundwater decline, and knowing how wet the soil is, field by field, lets farmers water only when and where it is needed. Satellites such as NASA’s SMAP cover the globe but at 9–36 km resolution, far coarser than a farm field. Ground sensors are accurate but sparse. This project uses machine learning and data fusion to combine the two and predict soil moisture at field-relevant resolution."
   },
   {
-    "objectID": "research/ml.html#key-research-questions",
-    "href": "research/ml.html#key-research-questions",
-    "title": "Generalizable & Trustworthy Machine Learning",
-    "section": "Key Research Questions",
-    "text": "Key Research Questions\n\nHow can models learn useful representations from weakly labeled or partially labeled data?\nHow can probabilistic and generative models stay reliable when data are limited or uncertain?"
+    "objectID": "research/soil-moisture.html#what-we-are-working-on",
+    "href": "research/soil-moisture.html#what-we-are-working-on",
+    "title": "Higher-Resolution Soil-Moisture Prediction Using Satellite Data and Sparse Local Sensor Networks",
+    "section": "What We Are Working On",
+    "text": "What We Are Working On\n\nBenchmark reliability: testing how far ground-truth datasets such as the International Soil Moisture Network (ISMN) can be trusted to train and evaluate models. Our first case study found that satellite accuracy varies strongly by site, which argues for validating against several data sources.\nSatellite–sensor fusion: combining coarse satellite observations with sparse local sensors and ancillary data to produce higher-resolution soil-moisture estimates.\nLocal sensor networks: connecting in-field sensors that stream soil moisture and temperature.\nForecasting: deep-learning models that predict soil moisture from recent soil-moisture and precipitation histories.\n\nFor methods and results, please see the publications below."
   },
   {
-    "objectID": "research/ml.html#selected-publications",
-    "href": "research/ml.html#selected-publications",
-    "title": "Generalizable & Trustworthy Machine Learning",
-    "section": "Selected Publications",
-    "text": "Selected Publications\nLearning from Weakly Labeled Faces and Video in the Wild D. Rim, K. Hasan, F. Puech, C. Pal. Pattern Recognition, 48(3), 759–771, 2015. DOI\nSemi-Supervised Learning for Wild Faces and Video D. Rim, K. Hasan, C. Pal. British Machine Vision Conference (BMVC), 2011. DOI\nImproving Facial Analysis and Performance Driven Animation through Disentangling Identity and Expression D. Rim, S. Honari, K. Hasan, C. J. Pal. Image and Vision Computing, 52, 125–140, 2016. DOI\nA New Smooth Approximation to the Zero One Loss with a Probabilistic Interpretation K. Hasan, C. Pal. ACM Transactions on Knowledge Discovery from Data (TKDD), 2019. DOI"
+    "objectID": "research/soil-moisture.html#publications-presentations",
+    "href": "research/soil-moisture.html#publications-presentations",
+    "title": "Higher-Resolution Soil-Moisture Prediction Using Satellite Data and Sparse Local Sensor Networks",
+    "section": "Publications & Presentations",
+    "text": "Publications & Presentations\nSoil Moisture Prediction and Benchmark Reliability: A Review with Multi-Site SMAP–ISMN Analysis K. Hasan, C. Mutegi, A. Muiruri, P. K. Amudala, A. Njiyo. International Journal On Advances in Intelligent Systems, 19(1&2), 2026.\nPredictive Modeling of Soil Moisture: A Review of Benchmark Datasets, Their Strengths, and Limitations K. Hasan, A. Muiruri. International Conference on Sustainable and Regenerative Farming (CSRF), 2025.\nHigher Resolution Soil Moisture Prediction using Satellite Data Presentation, GVSU Innovation Day, Grand Rapids, MI, December 2024."
   },
   {
-    "objectID": "research/heat-islands.html",
-    "href": "research/heat-islands.html",
-    "title": "Mapping Urban Heat Islands and Environmental Inequity in West Michigan",
-    "section": "",
-    "text": "← Back to AI for Scientific & Societal Applications\nFigure: Focused study area. Mean summer 2025 Landsat 8/9 land surface temperature in ~10 km patches for Muskegon, Ottawa and Kent counties, on a shared °C scale."
-  },
-  {
-    "objectID": "research/heat-islands.html#why-it-matters",
-    "href": "research/heat-islands.html#why-it-matters",
-    "title": "Mapping Urban Heat Islands and Environmental Inequity in West Michigan",
-    "section": "Why It Matters",
-    "text": "Why It Matters\nIn 44 major U.S. cities, more than 41 million people live in neighbourhoods that feel at least 4.4 °C (8 °F) hotter than their surroundings (Climate Central, 2023). Extreme heat does not fall evenly: it depends on how land is built, how much vegetation remains, and who lives there. West Michigan still lacks heat-equity maps that show where high surface temperatures and vulnerable communities overlap."
-  },
-  {
-    "objectID": "research/heat-islands.html#project-aims",
-    "href": "research/heat-islands.html#project-aims",
-    "title": "Mapping Urban Heat Islands and Environmental Inequity in West Michigan",
-    "section": "Project Aims",
-    "text": "Project Aims\n\nQuantify urban heat island intensity with NASA Earth observation data from Landsat 8–9 and ECOSTRESS.\nRelate surface temperature to vegetation, impervious surface and Census socio-demographic indicators.\nMap heat-vulnerability hotspots with a transferable method that other regions can reuse."
-  },
-  {
-    "objectID": "research/heat-islands.html#data-methods-phase-1",
-    "href": "research/heat-islands.html#data-methods-phase-1",
-    "title": "Mapping Urban Heat Islands and Environmental Inequity in West Michigan",
-    "section": "Data & Methods (Phase 1)",
-    "text": "Data & Methods (Phase 1)\nPhase 1 is a statewide county-level analysis that tests the approach before moving to census tracts.\n\nSatellite data: Landsat 8/9 Collection 2 land surface temperature (LST), summer 2025, in ~5 km patches for all 83 Michigan counties.\nSocio-demographic data: American Community Survey (ACS) 5-year 2020–2024 Data Profile, with 13 heat-vulnerability indicators such as age, income, poverty, housing, language and disability.\nIntegration: satellite and Census data joined by county FIPS code.\nAnalysis: Spearman correlations with false-discovery-rate (FDR) control, principal component analysis, and k-means clustering (k = 3).\n\nThe satellite processing runs on an open-source Python pipeline we built for this project. It searches for and downloads Landsat scenes, masks clouds with the QA_PIXEL band, and computes LST with full metadata so that every result can be reproduced.\n\n\n\nThree maps of Michigan counties side by side: mean land surface temperature (orange, 20–40 °C), median household income (blue, $50k–$100k), and population on a log scale (green, 3k–1M). Kent, Muskegon and Ottawa are outlined.\n\n\nFigure: Surface temperature, income and population across Michigan counties. Darker means higher. Kent, Muskegon and Ottawa are outlined. Grey counties had no LST in this run."
-  },
-  {
-    "objectID": "research/heat-islands.html#key-findings",
-    "href": "research/heat-islands.html#key-findings",
-    "title": "Mapping Urban Heat Islands and Environmental Inequity in West Michigan",
-    "section": "Key Findings",
-    "text": "Key Findings\n\nCounty groups\n\n\n\n\n\nMap of Michigan counties coloured by k-means cluster. The urban, diverse, hottest cluster is concentrated in southern Lower Michigan. The older, northern, cooler cluster covers most of the Upper Peninsula and the northern Lower Peninsula. The mid-sized, higher-income cluster fills most of the rest.\n\n\nFigure: k-means clusters (k = 3) of 75 counties. White counties are not clustered (fewer than 2 Landsat scenes).\n\n\n\n\n\nHeatmap of mean standardised values for each cluster. The urban, diverse, hottest cluster is well above average for mean LST, population, renter-occupied housing, non-white or Hispanic share and limited English. The older, northern, cooler cluster is above average for age 65+ and disability and below average for LST.\n\n\nFigure: Group profiles. Mean standardised value per cluster; red is above and blue is below the county average."
-  },
-  {
-    "objectID": "research/heat-islands.html#next-steps",
-    "href": "research/heat-islands.html#next-steps",
-    "title": "Mapping Urban Heat Islands and Environmental Inequity in West Michigan",
-    "section": "Next Steps",
-    "text": "Next Steps\n\nCensus-tract analysis for Kent, Muskegon and Ottawa counties\nAdd vegetation and impervious surface (NDVI from Sentinel-2; NLCD)\nBuild the Heat Vulnerability Index, combining heat exposure, population sensitivity and adaptive capacity\nAdd ECOSTRESS day–night land surface temperature\nCRF-regularised joint clustering, so that neighbouring tracts inform each other’s labels"
-  },
-  {
-    "objectID": "research/heat-islands.html#team",
-    "href": "research/heat-islands.html#team",
-    "title": "Mapping Urban Heat Islands and Environmental Inequity in West Michigan",
+    "objectID": "research/soil-moisture.html#team",
+    "href": "research/soil-moisture.html#team",
+    "title": "Higher-Resolution Soil-Moisture Prediction Using Satellite Data and Sparse Local Sensor Networks",
     "section": "Team",
-    "text": "Team\n\n\nKamrul Hasan, Principal Investigator, Department of Information Sciences & Technologies, Grand Valley State University\nA. Njiyo, Grand Valley State University\nG. Tommy, Grand Valley State University\nM. Ondiwa, Grand Valley State University\nD. Sichande, Grand Valley State University\n\nInterested in joining or collaborating? Please get in touch."
+    "text": "Team\n\n\nKamrul Hasan, Principal Investigator, Department of Information Sciences & Technologies, Grand Valley State University\nCliff Mutegi, Grand Valley State University\nArnold Muiruri, Grand Valley State University\nPuneeth Kumar Amudala, Grand Valley State University\nAndrew Njiyo, Grand Valley State University\n\nInterested in joining or collaborating? Please get in touch."
   },
   {
-    "objectID": "research/heat-islands.html#acknowledgment",
-    "href": "research/heat-islands.html#acknowledgment",
-    "title": "Mapping Urban Heat Islands and Environmental Inequity in West Michigan",
-    "section": "Acknowledgment",
-    "text": "Acknowledgment\nResearch reported here was supported in part by NASA under award number 80NSSC25M7087, Michigan Space Grant Consortium (MSGC). Any opinions, findings, and conclusions or recommendations expressed in this material are those of the authors and do not necessarily reflect the views of NASA."
+    "objectID": "research/index.html",
+    "href": "research/index.html",
+    "title": "Research",
+    "section": "",
+    "text": "My research develops generalizable and trustworthy AI methods and applies them to complex scientific and societal problems. I work with heterogeneous, limited, and uncertain data, including images, sensor observations, satellite imagery, text, and geospatial information, to build models that hold up beyond their training data.\n\n\n\nDiagram showing one research program, Generalizable and Trustworthy AI, branching into three tracks: machine learning from weak and multimodal data, AI for cybersecurity and AI safety, and AI for scientific and societal applications.\n\n\n\n\nGeneralizable & Trustworthy Machine Learning\nMachine learning and AI methods that generalize beyond their training data and work with limited, heterogeneous, uncertain, or multimodal data.\nExplore this track →\n\n\nAI for Cybersecurity & AI Safety\nApplying AI to cybersecurity, and building secure and trustworthy AI systems, including zero-day threat detection and LLM red teaming.\nExplore this track →\n\n\nAI for Scientific & Societal Applications\nData-driven methods for precision agriculture, environmental and climate analytics, and healthcare.\nExplore this track →"
   },
   {
     "objectID": "research/llm-red-teaming.html",
@@ -322,80 +280,122 @@
     "text": "Team\n\n\nKamrul Hasan, Department of Information Sciences & Technologies, Grand Valley State University\nSamah Mansour, College of Computing, Grand Valley State University\nHilda Ogamba, Grand Valley State University\n\nInterested in joining or collaborating? Please get in touch."
   },
   {
-    "objectID": "research/index.html",
-    "href": "research/index.html",
-    "title": "Research",
-    "section": "",
-    "text": "My research develops generalizable and trustworthy AI methods and applies them to complex scientific and societal problems. I work with heterogeneous, limited, and uncertain data, including images, sensor observations, satellite imagery, text, and geospatial information, to build models that hold up beyond their training data.\n\n\n\nDiagram showing one research program, Generalizable and Trustworthy AI, branching into three tracks: machine learning from weak and multimodal data, AI for cybersecurity and AI safety, and AI for scientific and societal applications.\n\n\n\n\nGeneralizable & Trustworthy Machine Learning\nMachine learning and AI methods that generalize beyond their training data and work with limited, heterogeneous, uncertain, or multimodal data.\nExplore this track →\n\n\nAI for Cybersecurity & AI Safety\nApplying AI to cybersecurity, and building secure and trustworthy AI systems, including zero-day threat detection and LLM red teaming.\nExplore this track →\n\n\nAI for Scientific & Societal Applications\nData-driven methods for precision agriculture, environmental and climate analytics, and healthcare.\nExplore this track →"
-  },
-  {
-    "objectID": "research/soil-moisture.html",
-    "href": "research/soil-moisture.html",
-    "title": "Higher-Resolution Soil-Moisture Prediction Using Satellite Data and Sparse Local Sensor Networks",
-    "section": "",
-    "text": "← Back to AI for Scientific & Societal Applications\nFigure: Daily soil moisture from NASA SMAP (surface and root-zone) compared with ISMN ground measurements at Gaylord-9-SSW, Michigan. Source: Hasan et al. (2026)."
-  },
-  {
-    "objectID": "research/soil-moisture.html#overview",
-    "href": "research/soil-moisture.html#overview",
-    "title": "Higher-Resolution Soil-Moisture Prediction Using Satellite Data and Sparse Local Sensor Networks",
-    "section": "Overview",
-    "text": "Overview\nIrrigation is a major driver of groundwater decline, and knowing how wet the soil is, field by field, lets farmers water only when and where it is needed. Satellites such as NASA’s SMAP cover the globe but at 9–36 km resolution, far coarser than a farm field. Ground sensors are accurate but sparse. This project uses machine learning and data fusion to combine the two and predict soil moisture at field-relevant resolution."
-  },
-  {
-    "objectID": "research/soil-moisture.html#what-we-are-working-on",
-    "href": "research/soil-moisture.html#what-we-are-working-on",
-    "title": "Higher-Resolution Soil-Moisture Prediction Using Satellite Data and Sparse Local Sensor Networks",
-    "section": "What We Are Working On",
-    "text": "What We Are Working On\n\nBenchmark reliability: testing how far ground-truth datasets such as the International Soil Moisture Network (ISMN) can be trusted to train and evaluate models. Our first case study found that satellite accuracy varies strongly by site, which argues for validating against several data sources.\nSatellite–sensor fusion: combining coarse satellite observations with sparse local sensors and ancillary data to produce higher-resolution soil-moisture estimates.\nLocal sensor networks: connecting in-field sensors that stream soil moisture and temperature.\nForecasting: deep-learning models that predict soil moisture from recent soil-moisture and precipitation histories.\n\nFor methods and results, please see the publications below."
-  },
-  {
-    "objectID": "research/soil-moisture.html#publications-presentations",
-    "href": "research/soil-moisture.html#publications-presentations",
-    "title": "Higher-Resolution Soil-Moisture Prediction Using Satellite Data and Sparse Local Sensor Networks",
-    "section": "Publications & Presentations",
-    "text": "Publications & Presentations\nSoil Moisture Prediction and Benchmark Reliability: A Review with Multi-Site SMAP–ISMN Analysis K. Hasan, C. Mutegi, A. Muiruri, P. K. Amudala, A. Njiyo. International Journal On Advances in Intelligent Systems, 19(1&2), 2026.\nPredictive Modeling of Soil Moisture: A Review of Benchmark Datasets, Their Strengths, and Limitations K. Hasan, A. Muiruri. International Conference on Sustainable and Regenerative Farming (CSRF), 2025.\nHigher Resolution Soil Moisture Prediction using Satellite Data Presentation, GVSU Innovation Day, Grand Rapids, MI, December 2024."
-  },
-  {
-    "objectID": "research/soil-moisture.html#team",
-    "href": "research/soil-moisture.html#team",
-    "title": "Higher-Resolution Soil-Moisture Prediction Using Satellite Data and Sparse Local Sensor Networks",
-    "section": "Team",
-    "text": "Team\n\n\nKamrul Hasan, Principal Investigator, Department of Information Sciences & Technologies, Grand Valley State University\nCliff Mutegi, Grand Valley State University\nArnold Muiruri, Grand Valley State University\nPuneeth Kumar Amudala, Grand Valley State University\nAndrew Njiyo, Grand Valley State University\n\nInterested in joining or collaborating? Please get in touch."
-  },
-  {
-    "objectID": "research/applications.html",
-    "href": "research/applications.html",
+    "objectID": "research/scientific-applications.html",
+    "href": "research/scientific-applications.html",
     "title": "AI for Scientific & Societal Applications",
     "section": "",
     "text": "← Back to Research\nApplying AI and data-driven methods to important scientific, environmental, agricultural, and healthcare problems.\nFigure: K-means clustering (k = 5) of U.S. states by historical agricultural sales trends. Source: Hasan and Juma (2026), Fig. 8.\nFigure: Average daily soil moisture from SMAP (surface and root-zone) compared with an ISMN in-situ station at Gaylord-9-SSW, Michigan. Source: Hasan and Muiruri (2025), Fig. 1."
   },
   {
-    "objectID": "research/applications.html#research-topics",
-    "href": "research/applications.html#research-topics",
+    "objectID": "research/scientific-applications.html#research-topics",
+    "href": "research/scientific-applications.html#research-topics",
     "title": "AI for Scientific & Societal Applications",
     "section": "Research Topics",
     "text": "Research Topics\n\nPrecision agriculture\nSoil-moisture monitoring and prediction\nRemote sensing and Earth observation\nEnvironmental and climate analytics\nHealthcare and medical AI\nData-driven decision support"
   },
   {
-    "objectID": "research/applications.html#key-research-questions",
-    "href": "research/applications.html#key-research-questions",
+    "objectID": "research/scientific-applications.html#key-research-questions",
+    "href": "research/scientific-applications.html#key-research-questions",
     "title": "AI for Scientific & Societal Applications",
     "section": "Key Research Questions",
     "text": "Key Research Questions\n\nHow can satellite data and sparse local sensor networks improve soil-moisture prediction?\nHow can machine learning reveal patterns in heterogeneous public health and environmental data?"
   },
   {
-    "objectID": "research/applications.html#current-projects",
-    "href": "research/applications.html#current-projects",
+    "objectID": "research/scientific-applications.html#current-projects",
+    "href": "research/scientific-applications.html#current-projects",
     "title": "AI for Scientific & Societal Applications",
     "section": "Current Projects",
     "text": "Current Projects\n\nMapping urban heat islands and environmental inequity in West Michigan (MSGC/NASA seed project)\nHigher-resolution soil-moisture prediction using satellite data and sparse local sensor networks\nDevelopment and clinical validation of an AI-powered diagnostic tool for dental caries"
   },
   {
-    "objectID": "research/applications.html#selected-publications",
-    "href": "research/applications.html#selected-publications",
+    "objectID": "research/scientific-applications.html#selected-publications",
+    "href": "research/scientific-applications.html#selected-publications",
     "title": "AI for Scientific & Societal Applications",
     "section": "Selected Publications",
     "text": "Selected Publications\nSoil Moisture Prediction and Benchmark Reliability: A Review with Multi-Site SMAP–ISMN Analysis K. Hasan, C. Mutegi, A. Muiruri, P. K. Amudala, A. Njiyo. International Journal On Advances in Intelligent Systems, 19(1&2), 2026.\nBeyond Conventional Surveys: A Machine Learning Approach to Understanding Precision Agriculture Adoption in the U.S. K. Hasan, D. Juma. International Journal of Agricultural and Biosystems Engineering, 20(2), 2026.\nPredictive Modeling of Soil Moisture: A Review of Benchmark Datasets, Their Strengths, and Limitations K. Hasan, A. Muiruri. International Conference on Sustainable and Regenerative Farming (CSRF), 2025.\nTowards Intelligent NICU Monitoring: Real-Time Anomaly Detection in Vital Signs Using Deep Learning Models P. Thatoi, R. Choudhary, A. L. Selvarathinam, S. D. S. Azariya, K. Hasan. 7th AI and Cloud Computing Conference, pp. 573–582, 2024. DOI\nStatus of Malaria in the African Continent: Data Mining Insights from Heterogeneous but Interrelated Data Sources K. Muchira, H. Sabbineni, J. M. Bollarapu, K. Hasan. Computer Science and Information Technology (CSIT), 2024. DOI"
+  },
+  {
+    "objectID": "research/heat-islands.html",
+    "href": "research/heat-islands.html",
+    "title": "Mapping Urban Heat Islands and Environmental Inequity in West Michigan",
+    "section": "",
+    "text": "← Back to AI for Scientific & Societal Applications\nFigure: Focused study area. Mean summer 2025 Landsat 8/9 land surface temperature in ~10 km patches for Muskegon, Ottawa and Kent counties, on a shared °C scale."
+  },
+  {
+    "objectID": "research/heat-islands.html#why-it-matters",
+    "href": "research/heat-islands.html#why-it-matters",
+    "title": "Mapping Urban Heat Islands and Environmental Inequity in West Michigan",
+    "section": "Why It Matters",
+    "text": "Why It Matters\nIn 44 major U.S. cities, more than 41 million people live in neighbourhoods that feel at least 4.4 °C (8 °F) hotter than their surroundings (Climate Central, 2023). Extreme heat does not fall evenly: it depends on how land is built, how much vegetation remains, and who lives there. West Michigan still lacks heat-equity maps that show where high surface temperatures and vulnerable communities overlap."
+  },
+  {
+    "objectID": "research/heat-islands.html#project-aims",
+    "href": "research/heat-islands.html#project-aims",
+    "title": "Mapping Urban Heat Islands and Environmental Inequity in West Michigan",
+    "section": "Project Aims",
+    "text": "Project Aims\n\nQuantify urban heat island intensity with NASA Earth observation data from Landsat 8–9 and ECOSTRESS.\nRelate surface temperature to vegetation, impervious surface and Census socio-demographic indicators.\nMap heat-vulnerability hotspots with a transferable method that other regions can reuse."
+  },
+  {
+    "objectID": "research/heat-islands.html#data-methods-phase-1",
+    "href": "research/heat-islands.html#data-methods-phase-1",
+    "title": "Mapping Urban Heat Islands and Environmental Inequity in West Michigan",
+    "section": "Data & Methods (Phase 1)",
+    "text": "Data & Methods (Phase 1)\nPhase 1 is a statewide county-level analysis that tests the approach before moving to census tracts.\n\nSatellite data: Landsat 8/9 Collection 2 land surface temperature (LST), summer 2025, in ~5 km patches for all 83 Michigan counties.\nSocio-demographic data: American Community Survey (ACS) 5-year 2020–2024 Data Profile, with 13 heat-vulnerability indicators such as age, income, poverty, housing, language and disability.\nIntegration: satellite and Census data joined by county FIPS code.\nAnalysis: Spearman correlations with false-discovery-rate (FDR) control, principal component analysis, and k-means clustering (k = 3).\n\nThe satellite processing runs on an open-source Python pipeline we built for this project. It searches for and downloads Landsat scenes, masks clouds with the QA_PIXEL band, and computes LST with full metadata so that every result can be reproduced.\n\n\n\nThree maps of Michigan counties side by side: mean land surface temperature (orange, 20–40 °C), median household income (blue, $50k–$100k), and population on a log scale (green, 3k–1M). Kent, Muskegon and Ottawa are outlined.\n\n\nFigure: Surface temperature, income and population across Michigan counties. Darker means higher. Kent, Muskegon and Ottawa are outlined. Grey counties had no LST in this run."
+  },
+  {
+    "objectID": "research/heat-islands.html#key-findings",
+    "href": "research/heat-islands.html#key-findings",
+    "title": "Mapping Urban Heat Islands and Environmental Inequity in West Michigan",
+    "section": "Key Findings",
+    "text": "Key Findings\n\nCounty groups\n\n\n\n\n\nMap of Michigan counties coloured by k-means cluster. The urban, diverse, hottest cluster is concentrated in southern Lower Michigan. The older, northern, cooler cluster covers most of the Upper Peninsula and the northern Lower Peninsula. The mid-sized, higher-income cluster fills most of the rest.\n\n\nFigure: k-means clusters (k = 3) of 75 counties. White counties are not clustered (fewer than 2 Landsat scenes).\n\n\n\n\n\nHeatmap of mean standardised values for each cluster. The urban, diverse, hottest cluster is well above average for mean LST, population, renter-occupied housing, non-white or Hispanic share and limited English. The older, northern, cooler cluster is above average for age 65+ and disability and below average for LST.\n\n\nFigure: Group profiles. Mean standardised value per cluster; red is above and blue is below the county average."
+  },
+  {
+    "objectID": "research/heat-islands.html#next-steps",
+    "href": "research/heat-islands.html#next-steps",
+    "title": "Mapping Urban Heat Islands and Environmental Inequity in West Michigan",
+    "section": "Next Steps",
+    "text": "Next Steps\n\nCensus-tract analysis for Kent, Muskegon and Ottawa counties\nAdd vegetation and impervious surface (NDVI from Sentinel-2; NLCD)\nBuild the Heat Vulnerability Index, combining heat exposure, population sensitivity and adaptive capacity\nAdd ECOSTRESS day–night land surface temperature\nCRF-regularised joint clustering, so that neighbouring tracts inform each other’s labels"
+  },
+  {
+    "objectID": "research/heat-islands.html#team",
+    "href": "research/heat-islands.html#team",
+    "title": "Mapping Urban Heat Islands and Environmental Inequity in West Michigan",
+    "section": "Team",
+    "text": "Team\n\n\nKamrul Hasan, Principal Investigator, Department of Information Sciences & Technologies, Grand Valley State University\nA. Njiyo, Grand Valley State University\nG. Tommy, Grand Valley State University\nM. Ondiwa, Grand Valley State University\nD. Sichande, Grand Valley State University\n\nInterested in joining or collaborating? Please get in touch."
+  },
+  {
+    "objectID": "research/heat-islands.html#acknowledgment",
+    "href": "research/heat-islands.html#acknowledgment",
+    "title": "Mapping Urban Heat Islands and Environmental Inequity in West Michigan",
+    "section": "Acknowledgment",
+    "text": "Acknowledgment\nResearch reported here was supported in part by NASA under award number 80NSSC25M7087, Michigan Space Grant Consortium (MSGC). Any opinions, findings, and conclusions or recommendations expressed in this material are those of the authors and do not necessarily reflect the views of NASA."
+  },
+  {
+    "objectID": "research/ml.html",
+    "href": "research/ml.html",
+    "title": "Generalizable & Trustworthy Machine Learning",
+    "section": "",
+    "text": "← Back to Research\nMachine learning and AI methods that generalize beyond their training data and operate effectively with limited, heterogeneous, uncertain, or multimodal data.\nFigure: Effect of classifier complexity and noisy-label learning on a two-moons dataset. Unlabeled data helps the flexible RBF classifier far more than the linear one. Source: Rim, Hasan, Puech, and Pal (2015), Fig. 3."
+  },
+  {
+    "objectID": "research/ml.html#research-topics",
+    "href": "research/ml.html#research-topics",
+    "title": "Generalizable & Trustworthy Machine Learning",
+    "section": "Research Topics",
+    "text": "Research Topics\n\nDeep and probabilistic machine learning\nSemi-supervised and weakly supervised learning\nGenerative AI and generative models\nMultimodal learning\nRepresentation learning\nRobustness, generalization, and trustworthy AI"
+  },
+  {
+    "objectID": "research/ml.html#key-research-questions",
+    "href": "research/ml.html#key-research-questions",
+    "title": "Generalizable & Trustworthy Machine Learning",
+    "section": "Key Research Questions",
+    "text": "Key Research Questions\n\nHow can models learn useful representations from weakly labeled or partially labeled data?\nHow can probabilistic and generative models stay reliable when data are limited or uncertain?"
+  },
+  {
+    "objectID": "research/ml.html#selected-publications",
+    "href": "research/ml.html#selected-publications",
+    "title": "Generalizable & Trustworthy Machine Learning",
+    "section": "Selected Publications",
+    "text": "Selected Publications\nLearning from Weakly Labeled Faces and Video in the Wild D. Rim, K. Hasan, F. Puech, C. Pal. Pattern Recognition, 48(3), 759–771, 2015. DOI\nSemi-Supervised Learning for Wild Faces and Video D. Rim, K. Hasan, C. Pal. British Machine Vision Conference (BMVC), 2011. DOI\nImproving Facial Analysis and Performance Driven Animation through Disentangling Identity and Expression D. Rim, S. Honari, K. Hasan, C. J. Pal. Image and Vision Computing, 52, 125–140, 2016. DOI\nA New Smooth Approximation to the Zero One Loss with a Probabilistic Interpretation K. Hasan, C. Pal. ACM Transactions on Knowledge Discovery from Data (TKDD), 2019. DOI"
   }
 ]
