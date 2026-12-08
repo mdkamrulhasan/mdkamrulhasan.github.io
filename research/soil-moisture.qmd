@@ -3,7 +3,7 @@ title: "Higher-Resolution Soil-Moisture Prediction Using Satellite Data and Spar
 subtitle: "Precision Agriculture Research Lab · Grand Valley State University"
 ---
 
-[← Back to AI for Scientific & Societal Applications](applications.qmd)
+[← Back to AI for Scientific & Societal Applications](scientific-applications.qmd)
 
 ![Line chart of daily soil moisture at the Gaylord-9-SSW station in Michigan from January 2023 to January 2025. SMAP surface and root-zone estimates follow the same seasonal pattern as the ISMN ground measurements but differ in magnitude.](../images/research/soil-moisture/smap-vs-ismn-michigan.png){width=100%}
 

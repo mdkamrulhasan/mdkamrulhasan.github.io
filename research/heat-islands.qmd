@@ -1,9 +1,11 @@
 ---
 title: "Mapping Urban Heat Islands and Environmental Inequity in West Michigan"
 subtitle: "MSGC Research Seed Project · Supported by NASA through the Michigan Space Grant Consortium"
+aliases:
+  - applications.html
 ---
 
-[← Back to AI for Scientific & Societal Applications](applications.qmd)
+[← Back to AI for Scientific & Societal Applications](scientific-applications.qmd)
 
 ![Overview map of Muskegon, Ottawa and Kent counties beside Lake Michigan, with three circular land-surface-temperature patches enlarged on the right. Kent is the hottest (mean 34.4 °C), followed by Ottawa (30.8 °C) and Muskegon (30.1 °C).](../images/research/heat-islands/study-area-lst.png){width=90% fig-align="center"}
 

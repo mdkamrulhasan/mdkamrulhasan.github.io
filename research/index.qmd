@@ -29,7 +29,7 @@ Applying AI to cybersecurity, and building secure and trustworthy AI systems, in
 
 Data-driven methods for precision agriculture, environmental and climate analytics, and healthcare.
 
-[Explore this track →](applications.qmd)
+[Explore this track →](scientific-applications.qmd)
 :::
 
 :::
