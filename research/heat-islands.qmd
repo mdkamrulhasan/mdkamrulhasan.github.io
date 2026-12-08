@@ -77,19 +77,3 @@ _Interested in joining or collaborating? Please [get in touch](../contact.qmd)._
 ## Acknowledgment
 
 Research reported here was supported in part by NASA under award number 80NSSC25M7087, Michigan Space Grant Consortium (MSGC). Any opinions, findings, and conclusions or recommendations expressed in this material are those of the authors and do not necessarily reflect the views of NASA.
-
-## Poster QR Code
-
-::: {.grid}
-
-::: {.g-col-12 .g-col-md-3}
-![QR code linking to this project page.](../images/research/heat-islands/qr-project-page.svg){width=160px}
-:::
-
-::: {.g-col-12 .g-col-md-9}
-Scan to open this page: <https://mdkamrulhasan.github.io/research/heat-islands.html>
-
-Print versions: [SVG](../images/research/heat-islands/qr-project-page.svg) · [PNG](../images/research/heat-islands/qr-project-page.png)
-:::
-
-:::
