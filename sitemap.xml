@@ -1,43 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://mdkamrulhasan.github.io/contact.html</loc>
-    <lastmod>2026-12-08T12:05:18.106Z</lastmod>
-  </url>
-  <url>
-    <loc>https://mdkamrulhasan.github.io/research/heat-islands.html</loc>
-    <lastmod>2026-12-08T12:05:18.120Z</lastmod>
-  </url>
-  <url>
-    <loc>https://mdkamrulhasan.github.io/research/cybersecurity.html</loc>
-    <lastmod>2026-12-08T12:05:18.120Z</lastmod>
+    <loc>https://mdkamrulhasan.github.io/cv.html</loc>
+    <lastmod>2026-12-08T12:16:15.158Z</lastmod>
   </url>
   <url>
     <loc>https://mdkamrulhasan.github.io/research/ml.html</loc>
-    <lastmod>2026-12-08T12:05:18.120Z</lastmod>
+    <lastmod>2026-12-08T12:16:15.172Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mdkamrulhasan.github.io/research/heat-islands.html</loc>
+    <lastmod>2026-12-08T12:16:15.172Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mdkamrulhasan.github.io/research/llm-red-teaming.html</loc>
+    <lastmod>2026-12-08T12:16:15.172Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mdkamrulhasan.github.io/research/cybersecurity.html</loc>
+    <lastmod>2026-12-08T12:16:15.172Z</lastmod>
   </url>
   <url>
     <loc>https://mdkamrulhasan.github.io/index.html</loc>
-    <lastmod>2026-12-08T12:05:18.120Z</lastmod>
+    <lastmod>2026-12-08T12:16:15.172Z</lastmod>
   </url>
   <url>
-    <loc>https://mdkamrulhasan.github.io/cv.html</loc>
-    <lastmod>2026-12-08T12:05:18.106Z</lastmod>
+    <loc>https://mdkamrulhasan.github.io/contact.html</loc>
+    <lastmod>2026-12-08T12:16:15.158Z</lastmod>
   </url>
   <url>
     <loc>https://mdkamrulhasan.github.io/teaching.html</loc>
-    <lastmod>2026-12-08T12:05:18.120Z</lastmod>
+    <lastmod>2026-12-08T12:16:15.172Z</lastmod>
   </url>
   <url>
-    <loc>https://mdkamrulhasan.github.io/research/soil-moisture.html</loc>
-    <lastmod>2026-12-08T12:05:18.120Z</lastmod>
+    <loc>https://mdkamrulhasan.github.io/research/zero-shot-ids.html</loc>
+    <lastmod>2026-12-08T12:16:15.172Z</lastmod>
   </url>
   <url>
     <loc>https://mdkamrulhasan.github.io/research/index.html</loc>
-    <lastmod>2026-12-08T12:05:18.120Z</lastmod>
+    <lastmod>2026-12-08T12:16:15.172Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mdkamrulhasan.github.io/research/soil-moisture.html</loc>
+    <lastmod>2026-12-08T12:16:15.172Z</lastmod>
   </url>
   <url>
     <loc>https://mdkamrulhasan.github.io/research/applications.html</loc>
-    <lastmod>2026-12-08T12:05:18.120Z</lastmod>
+    <lastmod>2026-12-08T12:16:15.172Z</lastmod>
   </url>
 </urlset>

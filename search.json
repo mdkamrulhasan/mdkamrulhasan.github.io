@@ -1,152 +1,5 @@
 [
   {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Contact",
-    "section": "",
-    "text": "Feel free to reach out:\n\nEmail: hasanka@gvsu.edu\nGitHub: github.com/mdkamrulhasan\nLinkedIn: linkedin.com/in/kamrul-hasan-ph-d-696b9365"
-  },
-  {
-    "objectID": "research/heat-islands.html",
-    "href": "research/heat-islands.html",
-    "title": "Mapping Urban Heat Islands and Environmental Inequity in West Michigan",
-    "section": "",
-    "text": "← Back to AI for Scientific & Societal Applications\nFigure: Focused study area. Mean summer 2025 Landsat 8/9 land surface temperature in ~10 km patches for Muskegon, Ottawa and Kent counties, on a shared °C scale."
-  },
-  {
-    "objectID": "research/heat-islands.html#why-it-matters",
-    "href": "research/heat-islands.html#why-it-matters",
-    "title": "Mapping Urban Heat Islands and Environmental Inequity in West Michigan",
-    "section": "Why It Matters",
-    "text": "Why It Matters\nIn 44 major U.S. cities, more than 41 million people live in neighbourhoods that feel at least 4.4 °C (8 °F) hotter than their surroundings (Climate Central, 2023). Extreme heat does not fall evenly: it depends on how land is built, how much vegetation remains, and who lives there. West Michigan still lacks heat-equity maps that show where high surface temperatures and vulnerable communities overlap."
-  },
-  {
-    "objectID": "research/heat-islands.html#project-aims",
-    "href": "research/heat-islands.html#project-aims",
-    "title": "Mapping Urban Heat Islands and Environmental Inequity in West Michigan",
-    "section": "Project Aims",
-    "text": "Project Aims\n\nQuantify urban heat island intensity with NASA Earth observation data from Landsat 8–9 and ECOSTRESS.\nRelate surface temperature to vegetation, impervious surface and Census socio-demographic indicators.\nMap heat-vulnerability hotspots with a transferable method that other regions can reuse."
-  },
-  {
-    "objectID": "research/heat-islands.html#data-methods-phase-1",
-    "href": "research/heat-islands.html#data-methods-phase-1",
-    "title": "Mapping Urban Heat Islands and Environmental Inequity in West Michigan",
-    "section": "Data & Methods (Phase 1)",
-    "text": "Data & Methods (Phase 1)\nPhase 1 is a statewide county-level analysis that tests the approach before moving to census tracts.\n\nSatellite data: Landsat 8/9 Collection 2 land surface temperature (LST), summer 2025, in ~5 km patches for all 83 Michigan counties.\nSocio-demographic data: American Community Survey (ACS) 5-year 2020–2024 Data Profile, with 13 heat-vulnerability indicators such as age, income, poverty, housing, language and disability.\nIntegration: satellite and Census data joined by county FIPS code.\nAnalysis: Spearman correlations with false-discovery-rate (FDR) control, principal component analysis, and k-means clustering (k = 3).\n\nThe satellite processing runs on an open-source Python pipeline we built for this project. It searches for and downloads Landsat scenes, masks clouds with the QA_PIXEL band, and computes LST with full metadata so that every result can be reproduced.\n\n\n\nThree maps of Michigan counties side by side: mean land surface temperature (orange, 20–40 °C), median household income (blue, $50k–$100k), and population on a log scale (green, 3k–1M). Kent, Muskegon and Ottawa are outlined.\n\n\nFigure: Surface temperature, income and population across Michigan counties. Darker means higher. Kent, Muskegon and Ottawa are outlined. Grey counties had no LST in this run."
-  },
-  {
-    "objectID": "research/heat-islands.html#key-findings",
-    "href": "research/heat-islands.html#key-findings",
-    "title": "Mapping Urban Heat Islands and Environmental Inequity in West Michigan",
-    "section": "Key Findings",
-    "text": "Key Findings\n\n\nHeat follows urbanisation\nPopulation: ρ = 0.77\nShare of children under 5: ρ = 0.72 Share of adults 65+: ρ = −0.71\n\n\nHotter is not poorer at county scale\nIncome: ρ = +0.40\nPoverty, mobile homes and older housing show no significant link with surface temperature at the county level.\n\n\nThree county groups\n\nUrban, diverse, hottest: 13 counties incl. Kent, median 36.5 °C\nMid-sized, higher income: 35 counties incl. Ottawa, 31.9 °C\nOlder, northern, coolest: 27 counties, 25.7 °C\n\n\n\nThe county-scale result that hotter counties are not poorer does not mean heat is shared fairly. County averages can hide differences between neighbourhoods inside a county, which is why Phase 2 moves to census tracts.\n\nWhat tracks heat\n\n\n\nDot plot of Spearman correlations with mean land surface temperature, with 95% confidence intervals. Population, share under age 5, renter-occupied housing, limited English, non-white or Hispanic share and median household income are significantly positive. Share with a disability and share age 65+ are significantly negative. Vehicle access, pre-1960 housing, mobile homes, poverty and uninsured rate are not significant.\n\n\nFigure: Spearman correlation of each indicator with mean LST, with 95% bootstrap confidence intervals. Blue means significant after FDR correction.\n\n\nCounty groups\n\n\n\n\n\nMap of Michigan counties coloured by k-means cluster. The urban, diverse, hottest cluster is concentrated in southern Lower Michigan. The older, northern, cooler cluster covers most of the Upper Peninsula and the northern Lower Peninsula. The mid-sized, higher-income cluster fills most of the rest.\n\n\nFigure: k-means clusters (k = 3) of 75 counties. White counties are not clustered (fewer than 2 Landsat scenes).\n\n\n\n\n\nHeatmap of mean standardised values for each cluster. The urban, diverse, hottest cluster is well above average for mean LST, population, renter-occupied housing, non-white or Hispanic share and limited English. The older, northern, cooler cluster is above average for age 65+ and disability and below average for LST.\n\n\nFigure: Group profiles. Mean standardised value per cluster; red is above and blue is below the county average."
-  },
-  {
-    "objectID": "research/heat-islands.html#next-steps",
-    "href": "research/heat-islands.html#next-steps",
-    "title": "Mapping Urban Heat Islands and Environmental Inequity in West Michigan",
-    "section": "Next Steps",
-    "text": "Next Steps\n\nCensus-tract analysis for Kent, Muskegon and Ottawa counties\nAdd vegetation and impervious surface (NDVI from Sentinel-2; NLCD)\nBuild the Heat Vulnerability Index, combining heat exposure, population sensitivity and adaptive capacity\nAdd ECOSTRESS day–night land surface temperature\nCRF-regularised joint clustering, so that neighbouring tracts inform each other’s labels"
-  },
-  {
-    "objectID": "research/heat-islands.html#team",
-    "href": "research/heat-islands.html#team",
-    "title": "Mapping Urban Heat Islands and Environmental Inequity in West Michigan",
-    "section": "Team",
-    "text": "Team\n\n\nKamrul Hasan, Principal Investigator, Department of Information Sciences & Technologies, Grand Valley State University\nA. Njiyo, Grand Valley State University\nG. Tommy, Grand Valley State University\nM. Ondiwa, Grand Valley State University\nD. Sichande, Grand Valley State University\n\nInterested in joining or collaborating? Please get in touch."
-  },
-  {
-    "objectID": "research/heat-islands.html#acknowledgment",
-    "href": "research/heat-islands.html#acknowledgment",
-    "title": "Mapping Urban Heat Islands and Environmental Inequity in West Michigan",
-    "section": "Acknowledgment",
-    "text": "Acknowledgment\nResearch reported here was supported in part by NASA under award number 80NSSC25M7087, Michigan Space Grant Consortium (MSGC). Any opinions, findings, and conclusions or recommendations expressed in this material are those of the authors and do not necessarily reflect the views of NASA."
-  },
-  {
-    "objectID": "research/heat-islands.html#poster-qr-code",
-    "href": "research/heat-islands.html#poster-qr-code",
-    "title": "Mapping Urban Heat Islands and Environmental Inequity in West Michigan",
-    "section": "Poster QR Code",
-    "text": "Poster QR Code\n\n\n\n\n\nQR code linking to this project page.\n\n\n\n\nScan to open this page: https://mdkamrulhasan.github.io/research/heat-islands.html\nPrint versions: SVG · PNG"
-  },
-  {
-    "objectID": "research/cybersecurity.html",
-    "href": "research/cybersecurity.html",
-    "title": "AI for Cybersecurity & AI Safety",
-    "section": "",
-    "text": "← Back to Research\nApplying AI to cybersecurity, and developing secure and trustworthy AI systems.\nFigure: Semantic mimicry: attacks disguised in the language of normal behavior cross a detector boundary designed to separate benign from malicious samples."
-  },
-  {
-    "objectID": "research/cybersecurity.html#research-topics",
-    "href": "research/cybersecurity.html#research-topics",
-    "title": "AI for Cybersecurity & AI Safety",
-    "section": "Research Topics",
-    "text": "Research Topics\n\nZero-day and zero-shot threat detection\nNetwork intrusion detection\nSemantic threat representation\nGenerative AI for cybersecurity\nLLM security and AI red teaming\nRAG and GraphRAG\nTrustworthy and secure generative AI"
-  },
-  {
-    "objectID": "research/cybersecurity.html#key-research-questions",
-    "href": "research/cybersecurity.html#key-research-questions",
-    "title": "AI for Cybersecurity & AI Safety",
-    "section": "Key Research Questions",
-    "text": "Key Research Questions\n\nHow can intrusion detection identify attack classes never seen during training?\nHow can LLM-based systems be evaluated for safety failures through automated red teaming?"
-  },
-  {
-    "objectID": "research/cybersecurity.html#selected-publications",
-    "href": "research/cybersecurity.html#selected-publications",
-    "title": "AI for Cybersecurity & AI Safety",
-    "section": "Selected Publications",
-    "text": "Selected Publications\nZero-Shot Network Intrusion Detection Using Semantic Learning and CVAE Augmentation H. Ogamba, K. Hasan, S. Mansour. IEEE Conference on Secure and Trustworthy Cyber Infrastructure for IoT, 2026. DOI\nBenchmarking the Effectiveness of AI-Driven Red Teaming Across Safety-Aligned Language Models J. Malicha, K. Hasan. IEEE Conference on Secure and Trustworthy Cyber Infrastructure for IoT, 2026. DOI"
-  },
-  {
-    "objectID": "research/ml.html",
-    "href": "research/ml.html",
-    "title": "Generalizable & Trustworthy Machine Learning",
-    "section": "",
-    "text": "← Back to Research\nMachine learning and AI methods that generalize beyond their training data and operate effectively with limited, heterogeneous, uncertain, or multimodal data.\nFigure: Effect of classifier complexity and noisy-label learning on a two-moons dataset. Unlabeled data helps the flexible RBF classifier far more than the linear one. Source: Rim, Hasan, Puech, and Pal (2015), Fig. 3."
-  },
-  {
-    "objectID": "research/ml.html#research-topics",
-    "href": "research/ml.html#research-topics",
-    "title": "Generalizable & Trustworthy Machine Learning",
-    "section": "Research Topics",
-    "text": "Research Topics\n\nDeep and probabilistic machine learning\nSemi-supervised and weakly supervised learning\nGenerative AI and generative models\nMultimodal learning\nRepresentation learning\nRobustness, generalization, and trustworthy AI"
-  },
-  {
-    "objectID": "research/ml.html#key-research-questions",
-    "href": "research/ml.html#key-research-questions",
-    "title": "Generalizable & Trustworthy Machine Learning",
-    "section": "Key Research Questions",
-    "text": "Key Research Questions\n\nHow can models learn useful representations from weakly labeled or partially labeled data?\nHow can probabilistic and generative models stay reliable when data are limited or uncertain?"
-  },
-  {
-    "objectID": "research/ml.html#selected-publications",
-    "href": "research/ml.html#selected-publications",
-    "title": "Generalizable & Trustworthy Machine Learning",
-    "section": "Selected Publications",
-    "text": "Selected Publications\nLearning from Weakly Labeled Faces and Video in the Wild D. Rim, K. Hasan, F. Puech, C. Pal. Pattern Recognition, 48(3), 759–771, 2015. DOI\nSemi-Supervised Learning for Wild Faces and Video D. Rim, K. Hasan, C. Pal. British Machine Vision Conference (BMVC), 2011. DOI\nImproving Facial Analysis and Performance Driven Animation through Disentangling Identity and Expression D. Rim, S. Honari, K. Hasan, C. J. Pal. Image and Vision Computing, 52, 125–140, 2016. DOI\nA New Smooth Approximation to the Zero One Loss with a Probabilistic Interpretation K. Hasan, C. Pal. ACM Transactions on Knowledge Discovery from Data (TKDD), 2019. DOI"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Md Kamrul Hasan",
-    "section": "",
-    "text": "Assistant Professor | AI & Machine Learning Researcher"
-  },
-  {
-    "objectID": "index.html#about-me",
-    "href": "index.html#about-me",
-    "title": "Md Kamrul Hasan",
-    "section": "About Me",
-    "text": "About Me\nI am an Assistant Professor in the Department of Information Sciences & Technologies at Grand Valley State University. My research focuses on artificial intelligence, machine learning, generative AI, and multimodal data analytics, with applications in precision agriculture, healthcare, environmental monitoring, and intelligent information systems.\nMy work explores how heterogeneous data—including text, images, sensor observations, satellite imagery, and geospatial information—can be integrated to develop practical and data-driven solutions to real-world problems. I am particularly interested in multimodal learning, predictive modeling, deep learning, and trustworthy AI.\nI also enjoy teaching and mentoring students in machine learning, data science, and software engineering, and collaborating on interdisciplinary research that connects computing with real-world applications."
-  },
-  {
-    "objectID": "index.html#find-me-online",
-    "href": "index.html#find-me-online",
-    "title": "Md Kamrul Hasan",
-    "section": "Find Me Online",
-    "text": "Find Me Online\n\nGitHub\nLinkedIn\nGVSU Faculty Profile"
-  },
-  {
     "objectID": "cv.html",
     "href": "cv.html",
     "title": "CV",
@@ -238,6 +91,195 @@
     "text": "Technical Skills\n\nLanguages: Python, C++, Java, MATLAB\nML / DL: TensorFlow, Keras, PyTorch, Spark ML, Azure ML, MLflow, MLOps\nBig Data: Apache Spark, Databricks, Delta Lake, BigQuery\nCloud: AWS, Azure, GCP\nDatabases: MySQL, Oracle, MS-SQL, BigQuery, MongoDB, Neo4j\nDevOps: Docker, Kubernetes, Git, SVN\nVisualization: Plotly, Dash, Matplotlib\nEnvironments: PyCharm, JupyterLab, Eclipse, IntelliJ, Visual Studio Code\n\nLast updated: October 4, 2026."
   },
   {
+    "objectID": "research/ml.html",
+    "href": "research/ml.html",
+    "title": "Generalizable & Trustworthy Machine Learning",
+    "section": "",
+    "text": "← Back to Research\nMachine learning and AI methods that generalize beyond their training data and operate effectively with limited, heterogeneous, uncertain, or multimodal data.\nFigure: Effect of classifier complexity and noisy-label learning on a two-moons dataset. Unlabeled data helps the flexible RBF classifier far more than the linear one. Source: Rim, Hasan, Puech, and Pal (2015), Fig. 3."
+  },
+  {
+    "objectID": "research/ml.html#research-topics",
+    "href": "research/ml.html#research-topics",
+    "title": "Generalizable & Trustworthy Machine Learning",
+    "section": "Research Topics",
+    "text": "Research Topics\n\nDeep and probabilistic machine learning\nSemi-supervised and weakly supervised learning\nGenerative AI and generative models\nMultimodal learning\nRepresentation learning\nRobustness, generalization, and trustworthy AI"
+  },
+  {
+    "objectID": "research/ml.html#key-research-questions",
+    "href": "research/ml.html#key-research-questions",
+    "title": "Generalizable & Trustworthy Machine Learning",
+    "section": "Key Research Questions",
+    "text": "Key Research Questions\n\nHow can models learn useful representations from weakly labeled or partially labeled data?\nHow can probabilistic and generative models stay reliable when data are limited or uncertain?"
+  },
+  {
+    "objectID": "research/ml.html#selected-publications",
+    "href": "research/ml.html#selected-publications",
+    "title": "Generalizable & Trustworthy Machine Learning",
+    "section": "Selected Publications",
+    "text": "Selected Publications\nLearning from Weakly Labeled Faces and Video in the Wild D. Rim, K. Hasan, F. Puech, C. Pal. Pattern Recognition, 48(3), 759–771, 2015. DOI\nSemi-Supervised Learning for Wild Faces and Video D. Rim, K. Hasan, C. Pal. British Machine Vision Conference (BMVC), 2011. DOI\nImproving Facial Analysis and Performance Driven Animation through Disentangling Identity and Expression D. Rim, S. Honari, K. Hasan, C. J. Pal. Image and Vision Computing, 52, 125–140, 2016. DOI\nA New Smooth Approximation to the Zero One Loss with a Probabilistic Interpretation K. Hasan, C. Pal. ACM Transactions on Knowledge Discovery from Data (TKDD), 2019. DOI"
+  },
+  {
+    "objectID": "research/heat-islands.html",
+    "href": "research/heat-islands.html",
+    "title": "Mapping Urban Heat Islands and Environmental Inequity in West Michigan",
+    "section": "",
+    "text": "← Back to AI for Scientific & Societal Applications\nFigure: Focused study area. Mean summer 2025 Landsat 8/9 land surface temperature in ~10 km patches for Muskegon, Ottawa and Kent counties, on a shared °C scale."
+  },
+  {
+    "objectID": "research/heat-islands.html#why-it-matters",
+    "href": "research/heat-islands.html#why-it-matters",
+    "title": "Mapping Urban Heat Islands and Environmental Inequity in West Michigan",
+    "section": "Why It Matters",
+    "text": "Why It Matters\nIn 44 major U.S. cities, more than 41 million people live in neighbourhoods that feel at least 4.4 °C (8 °F) hotter than their surroundings (Climate Central, 2023). Extreme heat does not fall evenly: it depends on how land is built, how much vegetation remains, and who lives there. West Michigan still lacks heat-equity maps that show where high surface temperatures and vulnerable communities overlap."
+  },
+  {
+    "objectID": "research/heat-islands.html#project-aims",
+    "href": "research/heat-islands.html#project-aims",
+    "title": "Mapping Urban Heat Islands and Environmental Inequity in West Michigan",
+    "section": "Project Aims",
+    "text": "Project Aims\n\nQuantify urban heat island intensity with NASA Earth observation data from Landsat 8–9 and ECOSTRESS.\nRelate surface temperature to vegetation, impervious surface and Census socio-demographic indicators.\nMap heat-vulnerability hotspots with a transferable method that other regions can reuse."
+  },
+  {
+    "objectID": "research/heat-islands.html#data-methods-phase-1",
+    "href": "research/heat-islands.html#data-methods-phase-1",
+    "title": "Mapping Urban Heat Islands and Environmental Inequity in West Michigan",
+    "section": "Data & Methods (Phase 1)",
+    "text": "Data & Methods (Phase 1)\nPhase 1 is a statewide county-level analysis that tests the approach before moving to census tracts.\n\nSatellite data: Landsat 8/9 Collection 2 land surface temperature (LST), summer 2025, in ~5 km patches for all 83 Michigan counties.\nSocio-demographic data: American Community Survey (ACS) 5-year 2020–2024 Data Profile, with 13 heat-vulnerability indicators such as age, income, poverty, housing, language and disability.\nIntegration: satellite and Census data joined by county FIPS code.\nAnalysis: Spearman correlations with false-discovery-rate (FDR) control, principal component analysis, and k-means clustering (k = 3).\n\nThe satellite processing runs on an open-source Python pipeline we built for this project. It searches for and downloads Landsat scenes, masks clouds with the QA_PIXEL band, and computes LST with full metadata so that every result can be reproduced.\n\n\n\nThree maps of Michigan counties side by side: mean land surface temperature (orange, 20–40 °C), median household income (blue, $50k–$100k), and population on a log scale (green, 3k–1M). Kent, Muskegon and Ottawa are outlined.\n\n\nFigure: Surface temperature, income and population across Michigan counties. Darker means higher. Kent, Muskegon and Ottawa are outlined. Grey counties had no LST in this run."
+  },
+  {
+    "objectID": "research/heat-islands.html#key-findings",
+    "href": "research/heat-islands.html#key-findings",
+    "title": "Mapping Urban Heat Islands and Environmental Inequity in West Michigan",
+    "section": "Key Findings",
+    "text": "Key Findings\n\n\nHeat follows urbanisation\nPopulation: ρ = 0.77\nShare of children under 5: ρ = 0.72 Share of adults 65+: ρ = −0.71\n\n\nHotter is not poorer at county scale\nIncome: ρ = +0.40\nPoverty, mobile homes and older housing show no significant link with surface temperature at the county level.\n\n\nThree county groups\n\nUrban, diverse, hottest: 13 counties incl. Kent, median 36.5 °C\nMid-sized, higher income: 35 counties incl. Ottawa, 31.9 °C\nOlder, northern, coolest: 27 counties, 25.7 °C\n\n\n\nThe county-scale result that hotter counties are not poorer does not mean heat is shared fairly. County averages can hide differences between neighbourhoods inside a county, which is why Phase 2 moves to census tracts.\n\nWhat tracks heat\n\n\n\nDot plot of Spearman correlations with mean land surface temperature, with 95% confidence intervals. Population, share under age 5, renter-occupied housing, limited English, non-white or Hispanic share and median household income are significantly positive. Share with a disability and share age 65+ are significantly negative. Vehicle access, pre-1960 housing, mobile homes, poverty and uninsured rate are not significant.\n\n\nFigure: Spearman correlation of each indicator with mean LST, with 95% bootstrap confidence intervals. Blue means significant after FDR correction.\n\n\nCounty groups\n\n\n\n\n\nMap of Michigan counties coloured by k-means cluster. The urban, diverse, hottest cluster is concentrated in southern Lower Michigan. The older, northern, cooler cluster covers most of the Upper Peninsula and the northern Lower Peninsula. The mid-sized, higher-income cluster fills most of the rest.\n\n\nFigure: k-means clusters (k = 3) of 75 counties. White counties are not clustered (fewer than 2 Landsat scenes).\n\n\n\n\n\nHeatmap of mean standardised values for each cluster. The urban, diverse, hottest cluster is well above average for mean LST, population, renter-occupied housing, non-white or Hispanic share and limited English. The older, northern, cooler cluster is above average for age 65+ and disability and below average for LST.\n\n\nFigure: Group profiles. Mean standardised value per cluster; red is above and blue is below the county average."
+  },
+  {
+    "objectID": "research/heat-islands.html#next-steps",
+    "href": "research/heat-islands.html#next-steps",
+    "title": "Mapping Urban Heat Islands and Environmental Inequity in West Michigan",
+    "section": "Next Steps",
+    "text": "Next Steps\n\nCensus-tract analysis for Kent, Muskegon and Ottawa counties\nAdd vegetation and impervious surface (NDVI from Sentinel-2; NLCD)\nBuild the Heat Vulnerability Index, combining heat exposure, population sensitivity and adaptive capacity\nAdd ECOSTRESS day–night land surface temperature\nCRF-regularised joint clustering, so that neighbouring tracts inform each other’s labels"
+  },
+  {
+    "objectID": "research/heat-islands.html#team",
+    "href": "research/heat-islands.html#team",
+    "title": "Mapping Urban Heat Islands and Environmental Inequity in West Michigan",
+    "section": "Team",
+    "text": "Team\n\n\nKamrul Hasan, Principal Investigator, Department of Information Sciences & Technologies, Grand Valley State University\nA. Njiyo, Grand Valley State University\nG. Tommy, Grand Valley State University\nM. Ondiwa, Grand Valley State University\nD. Sichande, Grand Valley State University\n\nInterested in joining or collaborating? Please get in touch."
+  },
+  {
+    "objectID": "research/heat-islands.html#acknowledgment",
+    "href": "research/heat-islands.html#acknowledgment",
+    "title": "Mapping Urban Heat Islands and Environmental Inequity in West Michigan",
+    "section": "Acknowledgment",
+    "text": "Acknowledgment\nResearch reported here was supported in part by NASA under award number 80NSSC25M7087, Michigan Space Grant Consortium (MSGC). Any opinions, findings, and conclusions or recommendations expressed in this material are those of the authors and do not necessarily reflect the views of NASA."
+  },
+  {
+    "objectID": "research/heat-islands.html#poster-qr-code",
+    "href": "research/heat-islands.html#poster-qr-code",
+    "title": "Mapping Urban Heat Islands and Environmental Inequity in West Michigan",
+    "section": "Poster QR Code",
+    "text": "Poster QR Code\n\n\n\n\n\nQR code linking to this project page.\n\n\n\n\nScan to open this page: https://mdkamrulhasan.github.io/research/heat-islands.html\nPrint versions: SVG · PNG"
+  },
+  {
+    "objectID": "research/llm-red-teaming.html",
+    "href": "research/llm-red-teaming.html",
+    "title": "AI-Driven Red Teaming of Large Language Models",
+    "section": "",
+    "text": "← Back to AI for Cybersecurity & AI Safety"
+  },
+  {
+    "objectID": "research/llm-red-teaming.html#overview",
+    "href": "research/llm-red-teaming.html#overview",
+    "title": "AI-Driven Red Teaming of Large Language Models",
+    "section": "Overview",
+    "text": "Overview\nLarge language models are trained to refuse harmful requests, yet carefully crafted prompts can still bypass their safeguards. Common ways of testing this are limited. Fixed lists of harmful prompts do not adapt to a particular model. Gradient-based attacks need full access to the model’s internals and a lot of computing power. This project studies automated, adaptive red teaming: using one AI system to probe another for safety failures, treating the target as a black box, the way a real attacker would."
+  },
+  {
+    "objectID": "research/llm-red-teaming.html#what-we-are-working-on",
+    "href": "research/llm-red-teaming.html#what-we-are-working-on",
+    "title": "AI-Driven Red Teaming of Large Language Models",
+    "section": "What We Are Working On",
+    "text": "What We Are Working On\n\nAI-driven attacks: an evolutionary system in which an instruction-tuned LLM rewrites and refines prompts based on how the target model responds.\nBenchmarking: comparing AI-driven attacks with static prompts and gradient-based (GCG) attacks across several safety-aligned 7B open-source models, on the AdvBench harmful-behaviors benchmark.\nTrustworthy evaluation: a two-stage judging pipeline (Llama-Guard classification, then Beaver-7B severity scoring), checked on benign prompts to rule out false alarms, and fully reproducible runs across random seeds.\n\nOur study found that adaptive attacks expose more safety failures than static prompts, and that robustness varies widely between models of the same size. We are now extending the benchmark with repeated runs and deeper statistical analysis. For methods and results, please see the publication below."
+  },
+  {
+    "objectID": "research/llm-red-teaming.html#publications",
+    "href": "research/llm-red-teaming.html#publications",
+    "title": "AI-Driven Red Teaming of Large Language Models",
+    "section": "Publications",
+    "text": "Publications\nBenchmarking the Effectiveness of AI-Driven Red Teaming Across Safety-Aligned Language Models J. Malicha, K. Hasan. IEEE Conference on Secure and Trustworthy Cyber Infrastructure for IoT, 2026. DOI"
+  },
+  {
+    "objectID": "research/llm-red-teaming.html#team",
+    "href": "research/llm-red-teaming.html#team",
+    "title": "AI-Driven Red Teaming of Large Language Models",
+    "section": "Team",
+    "text": "Team\n\n\nKamrul Hasan, Department of Information Sciences & Technologies, Grand Valley State University\nJoyce Malicha, Grand Valley State University\n\nInterested in joining or collaborating? Please get in touch."
+  },
+  {
+    "objectID": "research/cybersecurity.html",
+    "href": "research/cybersecurity.html",
+    "title": "AI for Cybersecurity & AI Safety",
+    "section": "",
+    "text": "← Back to Research\nApplying AI to cybersecurity, and developing secure and trustworthy AI systems.\nFigure: Semantic mimicry: attacks disguised in the language of normal behavior cross a detector boundary designed to separate benign from malicious samples."
+  },
+  {
+    "objectID": "research/cybersecurity.html#research-topics",
+    "href": "research/cybersecurity.html#research-topics",
+    "title": "AI for Cybersecurity & AI Safety",
+    "section": "Research Topics",
+    "text": "Research Topics\n\nZero-day and zero-shot threat detection\nNetwork intrusion detection\nSemantic threat representation\nGenerative AI for cybersecurity\nLLM security and AI red teaming\nRAG and GraphRAG\nTrustworthy and secure generative AI"
+  },
+  {
+    "objectID": "research/cybersecurity.html#key-research-questions",
+    "href": "research/cybersecurity.html#key-research-questions",
+    "title": "AI for Cybersecurity & AI Safety",
+    "section": "Key Research Questions",
+    "text": "Key Research Questions\n\nHow can intrusion detection identify attack classes never seen during training?\nHow can LLM-based systems be evaluated for safety failures through automated red teaming?"
+  },
+  {
+    "objectID": "research/cybersecurity.html#current-projects",
+    "href": "research/cybersecurity.html#current-projects",
+    "title": "AI for Cybersecurity & AI Safety",
+    "section": "Current Projects",
+    "text": "Current Projects\n\nZero-shot network intrusion detection\nAI-driven red teaming of large language models"
+  },
+  {
+    "objectID": "research/cybersecurity.html#selected-publications",
+    "href": "research/cybersecurity.html#selected-publications",
+    "title": "AI for Cybersecurity & AI Safety",
+    "section": "Selected Publications",
+    "text": "Selected Publications\nZero-Shot Network Intrusion Detection Using Semantic Learning and CVAE Augmentation H. Ogamba, K. Hasan, S. Mansour. IEEE Conference on Secure and Trustworthy Cyber Infrastructure for IoT, 2026. DOI\nBenchmarking the Effectiveness of AI-Driven Red Teaming Across Safety-Aligned Language Models J. Malicha, K. Hasan. IEEE Conference on Secure and Trustworthy Cyber Infrastructure for IoT, 2026. DOI"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Md Kamrul Hasan",
+    "section": "",
+    "text": "Assistant Professor | AI & Machine Learning Researcher"
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Md Kamrul Hasan",
+    "section": "About Me",
+    "text": "About Me\nI am an Assistant Professor in the Department of Information Sciences & Technologies at Grand Valley State University. My research focuses on artificial intelligence, machine learning, generative AI, and multimodal data analytics, with applications in precision agriculture, healthcare, environmental monitoring, and intelligent information systems.\nMy work explores how heterogeneous data—including text, images, sensor observations, satellite imagery, and geospatial information—can be integrated to develop practical and data-driven solutions to real-world problems. I am particularly interested in multimodal learning, predictive modeling, deep learning, and trustworthy AI.\nI also enjoy teaching and mentoring students in machine learning, data science, and software engineering, and collaborating on interdisciplinary research that connects computing with real-world applications."
+  },
+  {
+    "objectID": "index.html#find-me-online",
+    "href": "index.html#find-me-online",
+    "title": "Md Kamrul Hasan",
+    "section": "Find Me Online",
+    "text": "Find Me Online\n\nGitHub\nLinkedIn\nGVSU Faculty Profile"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Feel free to reach out:\n\nEmail: hasanka@gvsu.edu\nGitHub: github.com/mdkamrulhasan\nLinkedIn: linkedin.com/in/kamrul-hasan-ph-d-696b9365"
+  },
+  {
     "objectID": "teaching.html",
     "href": "teaching.html",
     "title": "Teaching",
@@ -250,6 +292,48 @@
     "title": "Teaching",
     "section": "Fall 2026",
     "text": "Fall 2026\n\n\n\n\nCIS 635 — Data Mining and Knowledge Discovery\nAn introduction to computational methods for knowledge discovery and data mining, covering data preparation, exploratory data analysis, predictive modeling, clustering, and association analysis using Python.\n\nSyllabus\nSchedule\nLecture Slides & Notebooks\nGitHub Repository\n\n\n\n\n\n\nSE 413/513 — Software Testing\nAn introduction to fundamental software testing principles and their practical application using Python-based testing tools, covering test design, automation, and evaluation across the software development lifecycle.\n\nSyllabus\nSchedule\nLecture Slides\nGitHub Repository"
+  },
+  {
+    "objectID": "research/zero-shot-ids.html",
+    "href": "research/zero-shot-ids.html",
+    "title": "Zero-Shot Network Intrusion Detection",
+    "section": "",
+    "text": "← Back to AI for Cybersecurity & AI Safety"
+  },
+  {
+    "objectID": "research/zero-shot-ids.html#overview",
+    "href": "research/zero-shot-ids.html#overview",
+    "title": "Zero-Shot Network Intrusion Detection",
+    "section": "Overview",
+    "text": "Overview\nMost network intrusion detection systems learn from labeled examples of known attacks, so they miss attack types that never appeared in their training data. New threats keep emerging, and retraining always lags behind. This project builds detectors that can recognize previously unseen attack categories by learning what attacks mean, not just what they look like."
+  },
+  {
+    "objectID": "research/zero-shot-ids.html#what-we-are-working-on",
+    "href": "research/zero-shot-ids.html#what-we-are-working-on",
+    "title": "Zero-Shot Network Intrusion Detection",
+    "section": "What We Are Working On",
+    "text": "What We Are Working On\n\nSemantic representations of attacks: learning compact, human-interpretable attributes of malicious behavior, so knowledge transfers from known attack types to new ones.\nGenerative data augmentation: using conditional variational autoencoders to create realistic synthetic samples for rare attack classes, reducing class imbalance without overfitting.\nReliable evaluation: testing each attack category as a true unknown (held out of training), and studying the trade-off between catching new attacks and raising false alarms.\n\nOur first study, on the UNSW-NB15 benchmark, detected held-out attacks consistently across all eight attack categories tested, including fuzzing attacks that earlier zero-shot methods struggled with. For methods and results, please see the publication below."
+  },
+  {
+    "objectID": "research/zero-shot-ids.html#publications",
+    "href": "research/zero-shot-ids.html#publications",
+    "title": "Zero-Shot Network Intrusion Detection",
+    "section": "Publications",
+    "text": "Publications\nZero-Shot Network Intrusion Detection Using Semantic Learning and CVAE Augmentation H. Ogamba, K. Hasan, S. Mansour. IEEE Conference on Secure and Trustworthy Cyber Infrastructure for IoT, 2026. DOI"
+  },
+  {
+    "objectID": "research/zero-shot-ids.html#team",
+    "href": "research/zero-shot-ids.html#team",
+    "title": "Zero-Shot Network Intrusion Detection",
+    "section": "Team",
+    "text": "Team\n\n\nKamrul Hasan, Department of Information Sciences & Technologies, Grand Valley State University\nSamah Mansour, College of Computing, Grand Valley State University\nHilda Ogamba, Grand Valley State University\n\nInterested in joining or collaborating? Please get in touch."
+  },
+  {
+    "objectID": "research/index.html",
+    "href": "research/index.html",
+    "title": "Research",
+    "section": "",
+    "text": "My research develops generalizable and trustworthy AI methods and applies them to complex scientific and societal problems. I work with heterogeneous, limited, and uncertain data, including images, sensor observations, satellite imagery, text, and geospatial information, to build models that hold up beyond their training data.\n\n\n\nDiagram showing one research program, Generalizable and Trustworthy AI, branching into three tracks: machine learning from weak and multimodal data, AI for cybersecurity and AI safety, and AI for scientific and societal applications.\n\n\n\n\nGeneralizable & Trustworthy Machine Learning\nMachine learning and AI methods that generalize beyond their training data and work with limited, heterogeneous, uncertain, or multimodal data.\nExplore this track →\n\n\nAI for Cybersecurity & AI Safety\nApplying AI to cybersecurity, and building secure and trustworthy AI systems, including zero-day threat detection and LLM red teaming.\nExplore this track →\n\n\nAI for Scientific & Societal Applications\nData-driven methods for precision agriculture, environmental and climate analytics, and healthcare.\nExplore this track →"
   },
   {
     "objectID": "research/soil-moisture.html",
@@ -285,13 +369,6 @@
     "title": "Higher-Resolution Soil-Moisture Prediction Using Satellite Data and Sparse Local Sensor Networks",
     "section": "Team",
     "text": "Team\n\n\nKamrul Hasan, Principal Investigator, Department of Information Sciences & Technologies, Grand Valley State University\nCliff Mutegi, Grand Valley State University\nArnold Muiruri, Grand Valley State University\nPuneeth Kumar Amudala, Grand Valley State University\nAndrew Njiyo, Grand Valley State University\n\nInterested in joining or collaborating? Please get in touch."
-  },
-  {
-    "objectID": "research/index.html",
-    "href": "research/index.html",
-    "title": "Research",
-    "section": "",
-    "text": "My research develops generalizable and trustworthy AI methods and applies them to complex scientific and societal problems. I work with heterogeneous, limited, and uncertain data, including images, sensor observations, satellite imagery, text, and geospatial information, to build models that hold up beyond their training data.\n\n\n\nDiagram showing one research program, Generalizable and Trustworthy AI, branching into three tracks: machine learning from weak and multimodal data, AI for cybersecurity and AI safety, and AI for scientific and societal applications.\n\n\n\n\nGeneralizable & Trustworthy Machine Learning\nMachine learning and AI methods that generalize beyond their training data and work with limited, heterogeneous, uncertain, or multimodal data.\nExplore this track →\n\n\nAI for Cybersecurity & AI Safety\nApplying AI to cybersecurity, and building secure and trustworthy AI systems, including zero-day threat detection and LLM red teaming.\nExplore this track →\n\n\nAI for Scientific & Societal Applications\nData-driven methods for precision agriculture, environmental and climate analytics, and healthcare.\nExplore this track →"
   },
   {
     "objectID": "research/applications.html",
