@@ -36,43 +36,6 @@ _Figure: Surface temperature, income and population across Michigan counties. Da
 
 ## Key Findings
 
-::: {.grid}
-
-::: {.g-col-12 .g-col-md-4 .research-card}
-### Heat follows urbanisation
-
-**Population: ρ = 0.77**
-
-Share of children under 5: ρ = 0.72
-Share of adults 65+: ρ = −0.71
-:::
-
-::: {.g-col-12 .g-col-md-4 .research-card}
-### Hotter is not poorer at county scale
-
-**Income: ρ = +0.40**
-
-Poverty, mobile homes and older housing show no significant link with surface temperature at the county level.
-:::
-
-::: {.g-col-12 .g-col-md-4 .research-card}
-### Three county groups
-
-- **Urban, diverse, hottest:** 13 counties incl. Kent, median 36.5 °C
-- **Mid-sized, higher income:** 35 counties incl. Ottawa, 31.9 °C
-- **Older, northern, coolest:** 27 counties, 25.7 °C
-:::
-
-:::
-
-The county-scale result that hotter counties are not poorer does not mean heat is shared fairly. County averages can hide differences between neighbourhoods inside a county, which is why Phase 2 moves to census tracts.
-
-### What tracks heat
-
-![Dot plot of Spearman correlations with mean land surface temperature, with 95% confidence intervals. Population, share under age 5, renter-occupied housing, limited English, non-white or Hispanic share and median household income are significantly positive. Share with a disability and share age 65+ are significantly negative. Vehicle access, pre-1960 housing, mobile homes, poverty and uninsured rate are not significant.](../images/research/heat-islands/spearman-correlations.png){width=80% fig-align="center"}
-
-_Figure: Spearman correlation of each indicator with mean LST, with 95% bootstrap confidence intervals. Blue means significant after FDR correction._
-
 ### County groups
 
 ::: {.grid}
