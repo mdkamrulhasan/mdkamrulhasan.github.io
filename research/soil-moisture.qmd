@@ -1,0 +1,48 @@
+---
+title: "Higher-Resolution Soil-Moisture Prediction Using Satellite Data and Sparse Local Sensor Networks"
+subtitle: "Precision Agriculture Research Lab · Grand Valley State University"
+---
+
+[← Back to AI for Scientific & Societal Applications](applications.qmd)
+
+![Line chart of daily soil moisture at the Gaylord-9-SSW station in Michigan from January 2023 to January 2025. SMAP surface and root-zone estimates follow the same seasonal pattern as the ISMN ground measurements but differ in magnitude.](../images/research/soil-moisture/smap-vs-ismn-michigan.png){width=100%}
+
+_Figure: Daily soil moisture from NASA SMAP (surface and root-zone) compared with ISMN ground measurements at Gaylord-9-SSW, Michigan. Source: Hasan et al. (2026)._
+
+## Overview
+
+Irrigation is a major driver of groundwater decline, and knowing how wet the soil is, field by field, lets farmers water only when and where it is needed. Satellites such as NASA's SMAP cover the globe but at 9–36 km resolution, far coarser than a farm field. Ground sensors are accurate but sparse. This project uses machine learning and data fusion to combine the two and predict soil moisture at field-relevant resolution.
+
+## What We Are Working On
+
+- **Benchmark reliability:** testing how far ground-truth datasets such as the International Soil Moisture Network (ISMN) can be trusted to train and evaluate models. Our first case study found that satellite accuracy varies strongly by site, which argues for validating against several data sources.
+- **Satellite–sensor fusion:** combining coarse satellite observations with sparse local sensors and ancillary data to produce higher-resolution soil-moisture estimates.
+- **Local sensor networks:** connecting in-field sensors that stream soil moisture and temperature.
+- **Forecasting:** deep-learning models that predict soil moisture from recent soil-moisture and precipitation histories.
+
+For methods and results, please see the publications below.
+
+## Publications & Presentations
+
+**Soil Moisture Prediction and Benchmark Reliability: A Review with Multi-Site SMAP–ISMN Analysis**
+K. Hasan, C. Mutegi, A. Muiruri, P. K. Amudala, A. Njiyo. _International Journal On Advances in Intelligent Systems_, 19(1&2), 2026.
+
+**Predictive Modeling of Soil Moisture: A Review of Benchmark Datasets, Their Strengths, and Limitations**
+K. Hasan, A. Muiruri. _International Conference on Sustainable and Regenerative Farming (CSRF)_, 2025.
+
+**Higher Resolution Soil Moisture Prediction using Satellite Data**
+Presentation, GVSU Innovation Day, Grand Rapids, MI, December 2024.
+
+## Team
+
+<!-- TODO: confirm roles and add photos, programs and short bios. -->
+
+- **Kamrul Hasan**, Principal Investigator, Department of Information Sciences & Technologies, Grand Valley State University
+- **Cliff Mutegi**, Grand Valley State University
+- **Arnold Muiruri**, Grand Valley State University
+- **Puneeth Kumar Amudala**, Grand Valley State University
+- **Andrew Njiyo**, Grand Valley State University
+
+_Interested in joining or collaborating? Please [get in touch](../contact.qmd)._
+
+<!-- TODO: add funding acknowledgment, if any. -->

@@ -31,7 +31,7 @@ _Figure: Average daily soil moisture from SMAP (surface and root-zone) compared 
 ## Current Projects
 
 - [Mapping urban heat islands and environmental inequity in West Michigan](heat-islands.qmd) (MSGC/NASA seed project)
-- Higher-resolution soil-moisture prediction using satellite data and sparse local sensor networks
+- [Higher-resolution soil-moisture prediction using satellite data and sparse local sensor networks](soil-moisture.qmd)
 - Development and clinical validation of an AI-powered diagnostic tool for dental caries
 
 ## Selected Publications
