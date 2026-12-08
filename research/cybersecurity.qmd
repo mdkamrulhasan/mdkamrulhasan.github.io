@@ -25,6 +25,11 @@ _Figure: Semantic mimicry: attacks disguised in the language of normal behavior 
 - How can intrusion detection identify attack classes never seen during training?
 - How can LLM-based systems be evaluated for safety failures through automated red teaming?
 
+## Current Projects
+
+- [Zero-shot network intrusion detection](zero-shot-ids.qmd)
+- [AI-driven red teaming of large language models](llm-red-teaming.qmd)
+
 ## Selected Publications
 
 **Zero-Shot Network Intrusion Detection Using Semantic Learning and CVAE Augmentation**

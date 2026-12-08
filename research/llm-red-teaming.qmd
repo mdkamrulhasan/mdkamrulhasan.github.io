@@ -1,0 +1,32 @@
+---
+title: "AI-Driven Red Teaming of Large Language Models"
+subtitle: "Automated safety testing of aligned LLMs · Grand Valley State University"
+---
+
+[← Back to AI for Cybersecurity & AI Safety](cybersecurity.qmd)
+
+## Overview
+
+Large language models are trained to refuse harmful requests, yet carefully crafted prompts can still bypass their safeguards. Common ways of testing this are limited. Fixed lists of harmful prompts do not adapt to a particular model. Gradient-based attacks need full access to the model's internals and a lot of computing power. This project studies **automated, adaptive red teaming**: using one AI system to probe another for safety failures, treating the target as a black box, the way a real attacker would.
+
+## What We Are Working On
+
+- **AI-driven attacks:** an evolutionary system in which an instruction-tuned LLM rewrites and refines prompts based on how the target model responds.
+- **Benchmarking:** comparing AI-driven attacks with static prompts and gradient-based (GCG) attacks across several safety-aligned 7B open-source models, on the AdvBench harmful-behaviors benchmark.
+- **Trustworthy evaluation:** a two-stage judging pipeline (Llama-Guard classification, then Beaver-7B severity scoring), checked on benign prompts to rule out false alarms, and fully reproducible runs across random seeds.
+
+Our study found that adaptive attacks expose more safety failures than static prompts, and that robustness varies widely between models of the same size. We are now extending the benchmark with repeated runs and deeper statistical analysis. For methods and results, please see the publication below.
+
+## Publications
+
+**Benchmarking the Effectiveness of AI-Driven Red Teaming Across Safety-Aligned Language Models**
+J. Malicha, K. Hasan. _IEEE Conference on Secure and Trustworthy Cyber Infrastructure for IoT_, 2026. [DOI](https://doi.org/10.1109/satc69565.2026.11542221)
+
+## Team
+
+<!-- TODO: confirm roles and add photos, programs and short bios. -->
+
+- **Kamrul Hasan**, Department of Information Sciences & Technologies, Grand Valley State University
+- **Joyce Malicha**, Grand Valley State University
+
+_Interested in joining or collaborating? Please [get in touch](../contact.qmd)._

@@ -1,0 +1,33 @@
+---
+title: "Zero-Shot Network Intrusion Detection"
+subtitle: "Detecting cyber attacks never seen during training · Grand Valley State University"
+---
+
+[← Back to AI for Cybersecurity & AI Safety](cybersecurity.qmd)
+
+## Overview
+
+Most network intrusion detection systems learn from labeled examples of known attacks, so they miss attack types that never appeared in their training data. New threats keep emerging, and retraining always lags behind. This project builds detectors that can recognize **previously unseen attack categories** by learning what attacks mean, not just what they look like.
+
+## What We Are Working On
+
+- **Semantic representations of attacks:** learning compact, human-interpretable attributes of malicious behavior, so knowledge transfers from known attack types to new ones.
+- **Generative data augmentation:** using conditional variational autoencoders to create realistic synthetic samples for rare attack classes, reducing class imbalance without overfitting.
+- **Reliable evaluation:** testing each attack category as a true unknown (held out of training), and studying the trade-off between catching new attacks and raising false alarms.
+
+Our first study, on the UNSW-NB15 benchmark, detected held-out attacks consistently across all eight attack categories tested, including fuzzing attacks that earlier zero-shot methods struggled with. For methods and results, please see the publication below.
+
+## Publications
+
+**Zero-Shot Network Intrusion Detection Using Semantic Learning and CVAE Augmentation**
+H. Ogamba, K. Hasan, S. Mansour. _IEEE Conference on Secure and Trustworthy Cyber Infrastructure for IoT_, 2026. [DOI](https://doi.org/10.1109/satc69565.2026.11542560)
+
+## Team
+
+<!-- TODO: confirm roles and add photos, programs and short bios. -->
+
+- **Kamrul Hasan**, Department of Information Sciences & Technologies, Grand Valley State University
+- **Samah Mansour**, College of Computing, Grand Valley State University
+- **Hilda Ogamba**, Grand Valley State University
+
+_Interested in joining or collaborating? Please [get in touch](../contact.qmd)._
