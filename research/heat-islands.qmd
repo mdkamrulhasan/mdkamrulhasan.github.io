@@ -5,10 +5,6 @@ subtitle: "MSGC Research Seed Project · Supported by NASA through the Michigan 
 
 [← Back to AI for Scientific & Societal Applications](applications.qmd)
 
-::: {.callout-note appearance="simple"}
-**Status:** Phase 1 (statewide county analysis) complete · Phase 2 (census-tract analysis) in progress
-:::
-
 ![Overview map of Muskegon, Ottawa and Kent counties beside Lake Michigan, with three circular land-surface-temperature patches enlarged on the right. Kent is the hottest (mean 34.4 °C), followed by Ottawa (30.8 °C) and Muskegon (30.1 °C).](../images/research/heat-islands/study-area-lst.png){width=90% fig-align="center"}
 
 _Figure: Focused study area. Mean summer 2025 Landsat 8/9 land surface temperature in ~10 km patches for Muskegon, Ottawa and Kent counties, on a shared °C scale._
