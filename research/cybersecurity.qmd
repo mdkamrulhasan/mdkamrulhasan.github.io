@@ -14,6 +14,7 @@ _Figure: Semantic mimicry: attacks disguised in the language of normal behavior 
 
 - Zero-day and zero-shot threat detection
 - Network intrusion detection
+- Trustworthy datasets and evaluation for intrusion detection
 - Semantic threat representation
 - Generative AI for cybersecurity
 - LLM security and AI red teaming
@@ -23,14 +24,19 @@ _Figure: Semantic mimicry: attacks disguised in the language of normal behavior 
 ## Key Research Questions
 
 - How can intrusion detection identify attack classes never seen during training?
+- When do intrusion detection results reflect flaws in a dataset, such as leaked capture times, rather than real detection ability?
 - How can LLM-based systems be evaluated for safety failures through automated red teaming?
 
 ## Current Projects
 
 - [Zero-shot network intrusion detection](zero-shot-ids.qmd)
 - [AI-driven red teaming of large language models](llm-red-teaming.qmd)
+- Timestamp leakage in intrusion detection datasets: tracing how capture time leaks into network flow features and how much it distorts detection results ([paper](https://arxiv.org/abs/2612.39747), [code](https://github.com/mdkamrulhasan/timestamp-leakage-ids))
 
 ## Selected Publications
+
+**Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact**
+K. Hasan. _arXiv preprint_ arXiv:2612.39747, 2026. [arXiv](https://arxiv.org/abs/2612.39747) · [Code](https://github.com/mdkamrulhasan/timestamp-leakage-ids)
 
 **Zero-Shot Network Intrusion Detection Using Semantic Learning and CVAE Augmentation**
 H. Ogamba, K. Hasan, S. Mansour. _IEEE Conference on Secure and Trustworthy Cyber Infrastructure for IoT_, 2026. [DOI](https://doi.org/10.1109/satc69565.2026.11542560)
